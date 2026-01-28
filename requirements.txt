@@ -1,0 +1,10 @@
+# Chat App Requirements
+# Python version: 3.7+
+# All dependencies are from Python standard library:
+# - socket (networking)
+# - threading (concurrent connections)
+# - hashlib (password hashing)
+# - uuid (session token generation)
+# - json (protocol encoding/decoding)
+
+# No external packages required
