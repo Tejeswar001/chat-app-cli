@@ -1,0 +1,24 @@
+Chat History: naidu and tej
+============================================================
+
+[2026-01-28 16:05:02] tej -> naidu
+  hello
+
+[2026-01-28 16:08:05] tej -> naidu
+  how are you
+
+[2026-01-28 16:08:09] naidu -> tej
+  im fine
+
+[2026-01-28 16:08:19] naidu -> tej
+  what about you
+
+[2026-01-28 16:08:24] tej -> naidu
+  im great
+
+[2026-01-28 16:09:03] naidu -> tej
+  see you
+
+[2026-01-28 16:09:09] tej -> naidu
+  yah see you
+
