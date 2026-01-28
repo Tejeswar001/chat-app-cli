@@ -43,13 +43,24 @@ def handle_client(conn):
                         }))
 
             elif msg["type"] == "CHAT":
-                sender = sessions.get(msg["token"])
+                token = msg.get("token")
+                sender = sessions.get(token)
+
+                if not sender:
+                    conn.sendall(encode({
+                        "type": "SYSTEM",
+                        "action": "error",
+                        "payload": {"message": "Unauthorized. Please login again."}
+                    }))
+                    continue
+
                 send_private(
                     sender,
                     msg["payload"]["to"],
                     msg["payload"]["message"],
                     online
                 )
+
 
     finally:
         if token:
